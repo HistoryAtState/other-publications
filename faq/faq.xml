@@ -106,6 +106,7 @@
                     information on their <ref target="$app/departmenthistory/travels/secretary"
                         >official travels</ref>.</p>
             </div>
+            <!--
             <div type="section" xml:id="department-and-personnel">
                 <head>Where can I find information about the history of the Department and its
                     personnel?</head>
@@ -113,6 +114,7 @@
                     in its personnel, visit our website’s <ref
                         target="$app/departmenthistory/timeline">Administrative Timeline</ref>.</p>
             </div>
+            -->
             <div type="section" xml:id="diplomatic-relations">
                 <head>Where can I find information about diplomatic relations between the United
                     States and other countries?</head>
